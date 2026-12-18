@@ -1,0 +1,14 @@
+msfadmin
+admin
+administrator
+root
+user
+service
+ftp
+postgres
+mysql
+tomcat
+guest
+test
+sys
+klog

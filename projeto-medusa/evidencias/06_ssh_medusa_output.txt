@@ -1,0 +1,23 @@
+=== Medusa SSH brute force (cenario extra) ===
+Medusa v2.2 [http://www.foofus.net] (C) JoMo-Kun / Foofus Networks <jmk@foofus.net>
+
+ACCOUNT CHECK: [ssh] Host: 127.0.0.1 (1 of 1, 0 complete) User: labuser (1 of 1, 0 complete) Password: 123456 (1 of 19 complete)
+ACCOUNT CHECK: [ssh] Host: 127.0.0.1 (1 of 1, 0 complete) User: labuser (1 of 1, 0 complete) Password: password (2 of 19 complete)
+ACCOUNT CHECK: [ssh] Host: 127.0.0.1 (1 of 1, 0 complete) User: labuser (1 of 1, 0 complete) Password: admin (3 of 19 complete)
+ACCOUNT CHECK: [ssh] Host: 127.0.0.1 (1 of 1, 0 complete) User: labuser (1 of 1, 0 complete) Password: root (4 of 19 complete)
+ACCOUNT CHECK: [ssh] Host: 127.0.0.1 (1 of 1, 0 complete) User: labuser (1 of 1, 0 complete) Password: msfadmin (5 of 19 complete)
+ACCOUNT CHECK: [ssh] Host: 127.0.0.1 (1 of 1, 0 complete) User: labuser (1 of 1, 0 complete) Password: toor (6 of 19 complete)
+ACCOUNT CHECK: [ssh] Host: 127.0.0.1 (1 of 1, 0 complete) User: labuser (1 of 1, 0 complete) Password: 12345 (7 of 19 complete)
+ACCOUNT CHECK: [ssh] Host: 127.0.0.1 (1 of 1, 0 complete) User: labuser (1 of 1, 0 complete) Password: qwerty (8 of 19 complete)
+ACCOUNT CHECK: [ssh] Host: 127.0.0.1 (1 of 1, 0 complete) User: labuser (1 of 1, 0 complete) Password: senha (9 of 19 complete)
+ACCOUNT CHECK: [ssh] Host: 127.0.0.1 (1 of 1, 0 complete) User: labuser (1 of 1, 0 complete) Password: 123456789 (10 of 19 complete)
+ACCOUNT CHECK: [ssh] Host: 127.0.0.1 (1 of 1, 0 complete) User: labuser (1 of 1, 0 complete) Password: abc123 (11 of 19 complete)
+ACCOUNT CHECK: [ssh] Host: 127.0.0.1 (1 of 1, 0 complete) User: labuser (1 of 1, 0 complete) Password: letmein (12 of 19 complete)
+ACCOUNT CHECK: [ssh] Host: 127.0.0.1 (1 of 1, 0 complete) User: labuser (1 of 1, 0 complete) Password: welcome (13 of 19 complete)
+ACCOUNT CHECK: [ssh] Host: 127.0.0.1 (1 of 1, 0 complete) User: labuser (1 of 1, 0 complete) Password: service (14 of 19 complete)
+ACCOUNT CHECK: [ssh] Host: 127.0.0.1 (1 of 1, 0 complete) User: labuser (1 of 1, 0 complete) Password: changeme (15 of 19 complete)
+ACCOUNT CHECK: [ssh] Host: 127.0.0.1 (1 of 1, 0 complete) User: labuser (1 of 1, 0 complete) Password: P@ssw0rd (16 of 19 complete)
+ACCOUNT CHECK: [ssh] Host: 127.0.0.1 (1 of 1, 0 complete) User: labuser (1 of 1, 0 complete) Password: password123 (17 of 19 complete)
+ACCOUNT CHECK: [ssh] Host: 127.0.0.1 (1 of 1, 0 complete) User: labuser (1 of 1, 0 complete) Password: 111111 (18 of 19 complete)
+ACCOUNT CHECK: [ssh] Host: 127.0.0.1 (1 of 1, 0 complete) User: labuser (1 of 1, 0 complete) Password: service123 (19 of 19 complete)
+ACCOUNT FOUND: [ssh] Host: 127.0.0.1 User: labuser Password: service123 [SUCCESS]

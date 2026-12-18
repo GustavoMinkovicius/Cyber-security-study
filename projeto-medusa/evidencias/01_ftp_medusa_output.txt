@@ -1,0 +1,11 @@
+Medusa v2.2 [http://www.foofus.net] (C) JoMo-Kun / Foofus Networks <jmk@foofus.net>
+
+ACCOUNT CHECK: [ftp] Host: 127.0.0.1 (1 of 1, 0 complete) User: msfadmin (1 of 14, 0 complete) Password: 123456 (1 of 18 complete)
+ACCOUNT CHECK: [ftp] Host: 127.0.0.1 (1 of 1, 0 complete) User: msfadmin (1 of 14, 0 complete) Password: admin (2 of 18 complete)
+ACCOUNT CHECK: [ftp] Host: 127.0.0.1 (1 of 1, 0 complete) User: msfadmin (1 of 14, 0 complete) Password: password (3 of 18 complete)
+ACCOUNT CHECK: [ftp] Host: 127.0.0.1 (1 of 1, 0 complete) User: msfadmin (1 of 14, 0 complete) Password: root (4 of 18 complete)
+ACCOUNT CHECK: [ftp] Host: 127.0.0.1 (1 of 1, 0 complete) User: msfadmin (1 of 14, 0 complete) Password: msfadmin (5 of 18 complete)
+ACCOUNT FOUND: [ftp] Host: 127.0.0.1 User: msfadmin Password: msfadmin [SUCCESS]
+ACCOUNT CHECK: [ftp] Host: 127.0.0.1 (1 of 1, 0 complete) User: msfadmin (1 of 14, 1 complete) Password: toor (6 of 18 complete)
+ACCOUNT CHECK: [ftp] Host: 127.0.0.1 (1 of 1, 0 complete) User: msfadmin (1 of 14, 1 complete) Password: qwerty (7 of 18 complete)
+ACCOUNT CHECK: [ftp] Host: 127.0.0.1 (1 of 1, 0 complete) User: msfadmin (1 of 14, 1 complete) Password: 12345 (8 of 18 complete)

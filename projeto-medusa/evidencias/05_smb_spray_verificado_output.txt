@@ -1,0 +1,11 @@
+=== Spray verificado (ground truth via smbclient) ===
+[*] Password spraying em //127.0.0.1:4445  (senha unica: Verao@2024)
+[*] Objetivo: 1 senha x N usuarios -> evita bloqueio por tentativas
+--------------------------------------------------------------
+[-] invalido: bob
+[-] invalido: alice
+[+] VALIDO:   carlos : Verao@2024
+[+] VALIDO:   suporte : Verao@2024
+[-] invalido: admin
+--------------------------------------------------------------
+[*] Fim do spraying.

@@ -1,0 +1,18 @@
+[global]
+   workgroup = WORKGROUP
+   server string = Lab SMB Server
+   security = user
+   map to guest = bad user
+   smb ports = 4445
+   log file = /tmp/samba/log.%m
+   pid directory = /tmp/samba
+   lock directory = /tmp/samba
+   state directory = /tmp/samba
+   cache directory = /tmp/samba
+   private dir = /tmp/samba/private
+   ncalrpc dir = /run/samba/ncalrpc
+   passdb backend = tdbsam:/tmp/samba/private/passdb.tdb
+[compartilhado]
+   path = /tmp/samba/share
+   read only = no
+   guest ok = no

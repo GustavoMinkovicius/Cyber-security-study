@@ -1,0 +1,6 @@
+=== Enumeracao de usuarios via rpcclient (null session) ===
+user:[bob] rid:[0x3e8]
+user:[carlos] rid:[0x3ea]
+user:[admin] rid:[0x3ec]
+user:[alice] rid:[0x3e9]
+user:[suporte] rid:[0x3eb]

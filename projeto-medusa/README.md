@@ -8,21 +8,6 @@ controles de mitigação.
 > 🎓 Desafio de projeto da **DIO (Digital Innovation One)** — formação em
 > fundamentos de segurança ofensiva/defensiva.
 
----
-
-## ⚠️ Aviso Legal e Ético
-
-Todo o conteúdo deste repositório destina-se **exclusivamente a fins
-educacionais** e foi executado em um **laboratório isolado**, composto por
-máquinas virtuais em rede *host-only* (sem acesso à internet), usando alvos
-**propositalmente vulneráveis** (Metasploitable 2 / DVWA).
-
-**Testar esses ataques contra sistemas de terceiros sem autorização por escrito
-é crime** (no Brasil, Lei 12.737/2012 — "Lei Carolina Dieckmann" — e Lei Geral
-de Proteção de Dados). Use este conhecimento para **defender**, nunca para atacar.
-
----
-
 ## 📑 Índice
 
 1. [Objetivos de aprendizagem](#-objetivos-de-aprendizagem)
@@ -407,10 +392,3 @@ Gere as derivadas com:
 - [DIO — GitHub Quickstart](https://github.com/digitalinnovationone/github-quickstart)
 
 ---
-
-<div align="center">
-
-**Projeto desenvolvido como parte da formação em Segurança da DIO.**
-Feito para aprender a **defender** — use com responsabilidade. 🛡️
-
-</div>

